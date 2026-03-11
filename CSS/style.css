@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body {
+    background-color: rgb(77, 52, 52);
+}
+
+main {
+    margin-left: 16px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.grid_container_general {
+    display: grid;
+    grid-template-rows: auto;
+    width: 40%;
+    margin: auto;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.grid_container0 {
+    border: 2px solid black;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(44, 100, 84);
+}
+
+h1 {
+    padding-bottom: 12px;
+    padding-top: 8px;
+}
+
+input, output {
+    padding: 4px 8px;
+    border: 2px solid black;
+    border-radius: 0px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(116, 215, 116);
+    width: 30px;
+    height: 20px;
+}
+
+button {
+    border: 1px solid black;
+    border-radius: 0px;
+    background-color: rgb(2, 0, 5);
+    color: white;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    width: 30px;
+    height: 30px;
+}
